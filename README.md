@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="mailto:09harshtalreja@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/harshtalreja09"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=harshtalreja09&style=flat&color=blue" alt="Profile Views"/>
+  <a href="https://linkedin.com/in/harshtalreja14"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=harshtalreja14&style=flat&color=blue" alt="Profile Views"/>
 </p>
 
 ---
@@ -91,12 +91,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshtalreja09&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshtalreja09&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=harshtalreja14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshtalreja14&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshtalreja09&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com/?user=harshtalreja14&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshtalreja14&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
 ---
